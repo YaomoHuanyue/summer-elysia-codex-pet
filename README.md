@@ -1,5 +1,7 @@
 # 夏日爱莉希雅 Codex 桌宠
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 以《崩坏3》爱莉希雅夏日装为参考制作的 Q 版 Codex v2 动画桌宠。造型以 Q 版参考图为最高优先级；鼠标悬停时，她会拿出水枪喷水。
 
 ![待机动画](preview/idle.gif)
@@ -41,3 +43,7 @@
 ## 声明
 
 这是非官方同人作品，与 HoYoverse / 米哈游无隶属或背书关系。《崩坏3》、爱莉希雅及相关角色与设计的权利归其各自权利人所有。本仓库仅用于个人学习与展示；请勿将其中的第三方角色素材用于商业用途。
+
+## 许可证
+
+本仓库原创配置、脚本与文档采用 **[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)**（`LicenseRef-MITNC-1.0`），对 Anthropic, PBC 及其关联方与 Claude 相关系统/爬虫保留全部权利。上述第三方角色与原作知识产权声明仍然有效。
